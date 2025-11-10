@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+yt-dlp
+openai-whisper
+ffmpeg-python
+python-multipart
+librosa
+soundfile
+numpy
+pydub
+
+sqlalchemy 
+psycopg2-binary 
+boto3 
+python-dotenv

@@ -1,0 +1,74 @@
+/* ---------------- BASE ---------------- */
+.session-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #c9d1d9;
+  background: transparent;
+  transition: background 0.2s ease, color 0.2s ease, border 0.2s ease;
+  border: 1px solid transparent;
+}
+
+/* ---------------- HOVER ---------------- */
+.session-item:hover {
+  background: #2d333b;
+  border-color: #30363d;
+}
+
+/* ---------------- ACTIVE ---------------- */
+.session-item.active {
+  background: #4a90e2; /* ✅ same as Transcribe button */
+  color: #ffffff;
+  border: 1px solid #6ab0ff;
+  box-shadow: 0 0 6px rgba(106, 176, 255, 0.4);
+}
+
+/* ---------------- CONTENT ---------------- */
+.session-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* Session title */
+.session-title {
+  font-weight: 500;
+  font-size: 0.9rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: inherit;
+}
+
+/* ✅ Updated date color */
+.session-date {
+  font-size: 0.75rem;
+  color: #9aa7b9; /* subtle cool blue-gray */
+  margin-left: 10px;
+}
+
+/* ---------------- EDIT INPUT ---------------- */
+.session-edit-input {
+  width: 100%;
+  background: #0d1117;
+  color: #e6edf3;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 6px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.session-edit-input:focus {
+  border-color: #4a90e2; /* ✅ matches Transcribe button */
+}
+
+/* Small spacing between sessions */
+.session-item + .session-item {
+  margin-top: 4px;
+}

@@ -1,0 +1,107 @@
+/* ------------------------------
+   🎧 VerboSphere Login Page
+---------------------------------*/
+
+.login-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #0d1117; /* matches your transcription background */
+  color: #e6edf3;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* ------------------------------
+   HEADER / TITLE
+---------------------------------*/
+.login-page h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #58a6ff; /* same accent blue as other buttons */
+}
+
+/* ------------------------------
+   FORM
+---------------------------------*/
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 320px;
+  background: #161b22;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #30363d;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* ------------------------------
+   INPUT FIELDS
+---------------------------------*/
+.login-form input {
+  background: #0d1117;
+  color: #e6edf3;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.login-form input:focus {
+  border-color: #58a6ff;
+  background: #0f172a;
+}
+
+/* ------------------------------
+   BUTTONS
+---------------------------------*/
+.login-btn,
+.skip-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 0.65rem 1rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.login-btn {
+  background-color: #4a90e2;
+  color: white;
+  font-weight: 500;
+}
+
+.login-btn:hover {
+  background-color: #3c7bc4;
+}
+
+.skip-btn {
+  background: transparent;
+  color: #8b949e;
+  margin-top: 1rem;
+}
+
+.skip-btn:hover {
+  color: #58a6ff;
+}
+
+/* ------------------------------
+   RESPONSIVE
+---------------------------------*/
+@media (max-width: 480px) {
+  .login-form {
+    width: 90%;
+    padding: 1rem;
+  }
+
+  .login-page h1 {
+    font-size: 1.75rem;
+  }
+}

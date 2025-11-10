@@ -1,0 +1,97 @@
+# =========================
+# 📦 Python (Backend)
+# =========================
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+*.log
+*.sqlite3
+*.db
+*.db-journal
+
+# Virtual environments
+venv/
+.env/
+.env.bak/
+*.env
+*.venv/
+*/venv/
+*/.venv/
+
+# Jupyter / notebooks
+.ipynb_checkpoints
+*.ipynb_save
+
+# Cache / Bytecode
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.dmypy.json
+__pypackages__/
+
+# =========================
+# 🌐 Node / React (Frontend)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# Build output
+build/
+dist/
+.cache/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# =========================
+# 🧰 IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# =========================
+# 🔒 OS / Misc
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.bak
+*.orig
+
+# =========================
+# 🧪 Logs and Temp
+# =========================
+logs/
+*.log
+tmp/
+temp/
+*.pid
+*.seed
+*.out
+*.err
+
+# =========================
+# 🧠 Local data / artifacts
+# =========================
+backend_fastapi/logs/
+backend_fastapi/db/*.db
+backend_fastapi/db/__pycache__/
+frontend_streamlit/.streamlit/
+downloads/
+uploads/
+cache/
+__temp__/

@@ -1,0 +1,133 @@
+.chat-bubble {
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px 0;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* ---- Video / iframe preview ---- */
+.media-preview {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.video-frame {
+  width: 100%;
+  max-width: 600px;
+  height: 320px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.15);
+}
+
+/* ---- Spinner ---- */
+.spinner {
+  text-align: center;
+  color: #ccc;
+  font-size: 0.95rem;
+  margin-top: 8px;
+  animation: blink 1.2s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+/* ---- Transcript block ---- */
+.transcription-output {
+  background: #2b2b2b;
+  border-radius: 8px;
+  padding: 12px;
+  max-height: 250px;         /* fixed height with scroll */
+  overflow-y: auto;
+  white-space: pre-wrap;
+  line-height: 1.4;
+  color: #ddd;
+  font-family: monospace;
+  font-size: 0.9rem;
+}
+
+/* ---- No-text fallback ---- */
+.no-text {
+  color: #888;
+  font-style: italic;
+}
+
+/* ---- Footer row  ---- */
+.transcription-footer {
+  display: flex;
+  justify-content: space-between; /* time left | buttons right */
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* ---- Duration meta ---- */
+.transcription-meta {
+  font-size: 0.8rem;
+  color: #aaa;
+  font-style: italic;
+}
+
+/* ---- Buttons ---- */
+.transcription-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.transcription-controls button {
+  background: #444;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.transcription-controls button:hover {
+  background: #666;
+}
+
+/* ---------------------------------------------------------
+   PROGRESS BAR (for live transcription updates)
+--------------------------------------------------------- */
+.spinner-container {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.progress-bar {
+  position: relative;
+  background: #333;
+  border-radius: 6px;
+  height: 8px;
+  width: 80%;
+  margin: 8px auto 0;
+  overflow: hidden;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  height: 100%;
+  width: 0%;
+  border-radius: 6px;
+  transition: width 0.3s ease-in-out;
+  animation: progressPulse 1.8s infinite ease-in-out;
+}
+
+/* Optional subtle glow effect */
+@keyframes progressPulse {
+  0%, 100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.3);
+  }
+}
+

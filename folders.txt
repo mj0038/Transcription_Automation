@@ -1,0 +1,43 @@
+backend/
+├── main.py
+├── requirements.txt
+│
+├── routers/                 # all API routes
+│   ├── transcribe.py
+│   ├── transcribe_stream.py
+│   ├── youtube.py
+│   ├── session.py           # 🆕 user/session mgmt API
+│   ├── metrics.py           # 🆕 model perf metrics / analytics
+│   └── health.py            # 🆕 /health endpoint
+│
+├── services/                # business logic layer
+│   ├── whisper/
+│   │   ├── base_loader.py
+│   │   ├── job_manager.py
+│   │   ├── transcriber_basic.py
+│   │   ├── transcriber_stream.py
+│   │   └── utils_audio.py
+│   ├── storage.py           # 🆕 save/load media (local/S3 switch)
+│   ├── analytics.py         # 🆕 compute duration, WER, latency
+│   ├── user_service.py      # 🆕 handle session/user creation
+│   └── job_service.py       # 🆕 manage job status
+│
+├── db/
+│   ├── __init__.py
+│   ├── models_sql.py        # 🆕 SQLAlchemy models
+│   ├── models_nosql.py      # 🆕 DynamoDB schema
+│   ├── init_db.py           # 🧪 local db setup
+│   └── connection.py        # 🧩 connect to SQLite / Postgres
+│
+├── utils/
+│   ├── env_utils.py         # 🧩 dotenv / boto3 env management
+│   ├── response.py
+│   ├── file_utils.py
+│   └── logger.py            # 🆕 structured logging
+│
+├── workers/
+│   ├── sse.py
+│   ├── celery_tasks.py      # 🆕 optional async task queue
+│   └── __init__.py
+│
+└── temp/

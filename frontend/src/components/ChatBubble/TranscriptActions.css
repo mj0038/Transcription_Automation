@@ -1,0 +1,68 @@
+/* src/components/ChatBubble/TranscriptActions.css */
+
+/* Footer container — align left & right sections inline */
+.transcription-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.25rem;
+  padding-top: 0.25rem;
+  border-top: 1px solid #222;
+  font-family: "Inter", sans-serif;
+  gap: 0.5rem;
+}
+
+/* Time / Meta info — subtle and aligned left */
+.transcription-meta {
+  color: #8b949e;
+  font-size: 0.8rem;
+  font-style: italic;
+  flex: 1;
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* Control buttons aligned right */
+.transcription-controls {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0;
+}
+
+/* Unified connected button group look */
+.action-btn {
+  background: #1b1f24;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+  font-size: 0.8rem;
+  padding: 0.35rem 0.65rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 0;
+}
+
+.action-btn:first-child {
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+
+.action-btn:last-child {
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+
+.action-btn:hover {
+  background: #2d333b;
+  border-color: #58a6ff;
+  color: #58a6ff;
+}
+
+.action-btn:active {
+  transform: scale(0.97);
+}
+
+/* Optional subtle divider hover glow */
+.transcription-footer:hover {
+  border-top-color: #30363d;
+}

@@ -1,0 +1,107 @@
+/* ---------------- SIDEBAR BASE ---------------- */
+.sidebar {
+  width: 260px;
+  background: #161b22;
+  border-right: 1px solid #30363d;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s ease;
+  overflow: hidden;
+}
+
+.sidebar.collapsed {
+  width: 60px;
+}
+
+/* ---------------- HEADER ---------------- */
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0.85rem;
+  border-bottom: 1px solid #21262d;
+}
+
+/* ---------------- NEW CHAT BUTTON ---------------- */
+.new-session-btn {
+  background: #21262d;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  padding: 0.45rem 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.new-session-btn:hover {
+  background: #2d333b;
+  border-color: #58a6ff;
+  color: #58a6ff;
+}
+
+.new-session-btn:active {
+  transform: scale(0.97);
+}
+
+/* ---------------- COLLAPSE BUTTON ---------------- */
+.collapse-btn {
+  background: transparent;
+  border: none;
+  color: #8b949e;
+  font-size: 1.15rem;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.collapse-btn:hover {
+  color: #58a6ff;
+  transform: scale(1.1);
+}
+
+/* ---------------- SESSION LIST ---------------- */
+.session-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5rem 0;
+  scrollbar-width: thin;
+  scrollbar-color: #30363d #161b22;
+}
+
+.session-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.session-list::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 10px;
+}
+
+.empty-text {
+  color: #8b949e;
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/* ---------------- COLLAPSED STATE ---------------- */
+.sidebar.collapsed .session-list {
+  display: none;
+}
+
+.sidebar.collapsed .new-session-btn {
+  font-size: 0;
+  padding: 0.45rem;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar.collapsed .new-session-btn::before {
+  content: "+";
+  font-size: 1rem;
+  color: #e6edf3;
+}

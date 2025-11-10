@@ -1,0 +1,38 @@
+/* src/components/InputBar/UploadButton.css */
+
+.upload-button-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px; /* space between mic and video icon */
+  background: #21262d;
+  border: 1px solid #30363d;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  color: #e6edf3;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+  user-select: none;
+}
+
+.upload-btn:hover {
+  background: #2d333b;
+  border-color: #4a90e2; /* same as transcribe-btn */
+  color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.4);
+}
+
+.upload-btn svg {
+  stroke: currentColor; /* makes Lucide icons inherit hover color */
+}
+
+.upload-btn:active {
+  transform: scale(0.96);
+}
